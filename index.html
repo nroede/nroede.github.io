@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nina Roede | Robotics PhD Researcher</title>
+    <style>
+      :root {
+        --bg: #f7f8fc;
+        --surface: #ffffff;
+        --text: #1c2434;
+        --muted: #56607a;
+        --accent: #4a78ff;
+        --border: #e8ebf3;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+      }
+
+      .container {
+        width: min(900px, calc(100% - 3rem));
+        margin: 3rem auto;
+      }
+
+      .hero {
+        background: linear-gradient(135deg, #ffffff, #f3f6ff);
+        border: 1px solid var(--border);
+        border-radius: 1rem;
+        padding: 2rem;
+        box-shadow: 0 12px 30px rgba(36, 54, 89, 0.08);
+      }
+
+      h1,
+      h2,
+      h3 {
+        margin-top: 0;
+        line-height: 1.2;
+      }
+
+      h1 {
+        font-size: clamp(1.8rem, 4vw, 2.4rem);
+        margin-bottom: 0.4rem;
+      }
+
+      .subtitle {
+        color: var(--muted);
+        margin-bottom: 1.2rem;
+      }
+
+      .quick-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.7rem;
+      }
+
+      .quick-links a {
+        display: inline-block;
+        text-decoration: none;
+        color: white;
+        background: var(--accent);
+        padding: 0.45rem 0.9rem;
+        border-radius: 999px;
+        font-weight: 600;
+        font-size: 0.92rem;
+      }
+
+      .section {
+        margin-top: 1.5rem;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 1rem;
+        padding: 1.4rem;
+      }
+
+      .section h2 {
+        margin-bottom: 0.8rem;
+      }
+
+      .updates,
+      .publications {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+      }
+
+      .updates li,
+      .publications li {
+        padding: 0.8rem 0;
+        border-top: 1px solid var(--border);
+      }
+
+      .updates li:first-child,
+      .publications li:first-child {
+        border-top: none;
+        padding-top: 0;
+      }
+
+      .date {
+        font-size: 0.85rem;
+        font-weight: 700;
+        color: var(--accent);
+      }
+
+      .publications a {
+        color: var(--text);
+        font-weight: 600;
+      }
+
+      footer {
+        margin: 2rem 0;
+        text-align: center;
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="container">
+      <section class="hero" aria-labelledby="name-heading">
+        <h1 id="name-heading">Nina Roede</h1>
+        <p class="subtitle">
+          PhD Student in Robotics · Building robust and intelligent robotic systems.
+        </p>
+        <p>
+          I am a robotics researcher focused on autonomous systems, robot perception,
+          and human-robot interaction. This site shares my latest work,
+          publications, and updates.
+        </p>
+        <nav class="quick-links" aria-label="Profile links">
+          <a href="#publications">Publications</a>
+          <a href="https://scholar.google.com" target="_blank" rel="noreferrer">Google Scholar</a>
+          <a href="https://www.linkedin.com" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a href="mailto:hello@example.com">Contact</a>
+        </nav>
+      </section>
+
+      <section class="section" id="announcements" aria-labelledby="announcements-heading">
+        <h2 id="announcements-heading">Announcements & Happenings</h2>
+        <ul class="updates">
+          <li>
+            <div class="date">Aug 2026</div>
+            New paper accepted at ICRA on adaptive motion planning for mobile manipulators.
+          </li>
+          <li>
+            <div class="date">Jun 2026</div>
+            Hosted a workshop on trustworthy autonomy in robotics.
+          </li>
+          <li>
+            <div class="date">Mar 2026</div>
+            Started collaboration on multi-robot coordination for field robotics.
+          </li>
+        </ul>
+      </section>
+
+      <section class="section" id="publications" aria-labelledby="publications-heading">
+        <h2 id="publications-heading">Selected Publications</h2>
+        <ul class="publications">
+          <li>
+            <a href="https://doi.org" target="_blank" rel="noreferrer">
+              Adaptive Motion Planning for Mobile Manipulators in Dynamic Environments
+            </a>
+            <div>Roede, N. et al. · ICRA 2026</div>
+          </li>
+          <li>
+            <a href="https://doi.org" target="_blank" rel="noreferrer">
+              Learning Safety-Aware Policies for Human-Robot Collaboration
+            </a>
+            <div>Roede, N. et al. · RSS 2025</div>
+          </li>
+          <li>
+            <a href="https://doi.org" target="_blank" rel="noreferrer">
+              Robust Perception Pipelines for Long-Horizon Autonomy
+            </a>
+            <div>Roede, N. et al. · RA-L 2024</div>
+          </li>
+        </ul>
+      </section>
+
+      <footer>
+        © <span id="year">2026</span> Nina Roede
+      </footer>
+    </main>
+  </body>
+</html>

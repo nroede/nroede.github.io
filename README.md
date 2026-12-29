@@ -1,7 +1,8 @@
 # Nils Roede — Personal Website
 
 A lightweight personal research website for a robotics PhD student. The site is
-plain HTML and CSS, so it has no package installation or build step.
+static HTML and CSS with a JavaScript simulation for the modular assembly
+figure. It has no package installation or build step.
 
 ## Run locally
 

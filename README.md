@@ -33,14 +33,19 @@ python3 -m http.server 8000 --bind 127.0.0.1
 
 ## Editing the site
 
-All page content and styles currently live in [`index.html`](index.html). Save
-your changes and refresh the browser to see them. No compilation is required.
+Page text and styles live in [`index.html`](index.html). The homepage displays
+[`nils-roede-headshot.webp`](assets/images/nils-roede-headshot.webp) as a centered
+square crop. Save your changes and refresh the browser to see them. No
+compilation is required.
 
-Before publishing, replace the sample biography, announcements, publications,
-email address, coordinates, and social profile URLs with your real information.
+The contact and profile links are beneath the homepage heading. To add a
+publication, edit the list beneath the Google Scholar link in the Publications
+section. Each entry links its title to the paper and lists the authors, venue
+or publication status, and year.
 
 ## Publishing
 
-This repository is structured for GitHub Pages. Push `index.html` to the branch
-configured as the Pages source in the repository settings; GitHub Pages can
-serve it directly without a build command.
+To publish from the repository root, select **Deploy from a branch** in
+**Settings → Pages** and choose the branch containing `index.html` and the
+`/ (root)` folder. Push site updates to that branch. GitHub Pages serves the
+site without a custom build command.

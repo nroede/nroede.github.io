@@ -39,9 +39,10 @@ square crop. Save your changes and refresh the browser to see them. No
 compilation is required.
 
 The contact and profile links are beneath the homepage heading. To add a
-publication, edit the list beneath the Google Scholar link in the Publications
-section. Each entry links its title to the paper and lists the authors, venue
-or publication status, and year.
+publication, edit the list in the Publications section.
+Each entry lists the authors, venue or publication status, and year.
+Link the title when the paper is public and add a separate Code link
+when a repository is available.
 
 ## Publishing
 

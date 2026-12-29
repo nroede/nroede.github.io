@@ -52,12 +52,11 @@
         position: absolute;
         top: 12px;
         left: 16px;
-        transform: translateY(calc(-100% - 16px));
         padding: 8px 12px;
         background: var(--ink);
         color: white;
       }
-      .skip-link:focus { transform: none; }
+      .skip-link:not(:focus) { clip-path: inset(50%); }
       .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 32px; }
       .brand { font: 500 0.78rem var(--mono); text-decoration: none; letter-spacing: 0.05em; }
       .brand::before { content: "●"; color: var(--orange); margin-right: 9px; }
@@ -130,11 +129,20 @@
       .research-tags { display: flex; flex-wrap: wrap; gap: 9px; margin: 30px 0 0; padding: 0; list-style: none; }
       .research-tags li { border: 1px solid var(--line); border-radius: 999px; padding: 7px 12px; color: var(--muted); font: 0.72rem var(--mono); background: rgba(255,255,255,.38); }
 
-      .publication-list { margin: 24px 0 0; padding: 0; list-style: none; }
+      .publication-list { margin: 0; padding: 0; list-style: none; }
       .publication-list li { padding-block: 16px; border-top: 1px solid var(--line); }
       .publication-list h3 { margin: 0 0 6px; font-size: 1.125rem; line-height: 1.4; }
       .publication-list p { margin: 0; font-size: 0.9rem; }
       .publication-meta { color: var(--muted); }
+      .publication-resources { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+      .publication-resource {
+        display: inline-block;
+        padding: 3px 10px;
+        border: 1px solid currentColor;
+        border-radius: 6px;
+        font-size: 0.875rem;
+        text-decoration: none;
+      }
 
       footer { padding-block: 58px; background: var(--ink); color: white; }
 
@@ -180,9 +188,11 @@
             </ul>
           </div>
           <p class="hero-copy">
-            I work with Mark Yim in Penn’s GRASP Lab and ModLab on modular and reconfigurable
-            robots. I explore how robots can rearrange their parts or combine actuators
-            to suit the task at hand.
+            I’m a PhD student and NSF Graduate Research Fellow in the ModLab within the GRASP Lab
+            at the University of Pennsylvania, advised by Dr. Mark Yim. I work on modular and
+            reconfigurable robot design, simulation, and morphogenesis.
+            I’m especially interested in how modular robots can reconfigure and reassemble into
+            efficient forms suited to the demands of a task and the constraints of their environment.
           </p>
           <p class="research-link"><a class="text-link" href="#publications">View my research</a></p>
         </div>
@@ -216,7 +226,6 @@
         <div class="section-grid shell">
           <h2>Publications</h2>
           <div>
-            <a class="text-link" href="https://scholar.google.com/citations?hl=en&amp;user=tCcTSPsAAAAJ" target="_blank" rel="noreferrer">View publications on Google Scholar</a>
             <ul class="publication-list" role="list">
               <li>
                 <h3><a class="text-link" href="https://arxiv.org/abs/2612.02803">Design of a Uniform Twisted-String Actuator for Robotic Motion</a></h3>
@@ -227,12 +236,26 @@
                 <h3><a class="text-link" href="https://doi.org/10.1109/IROS61738.2026.11776468">Design and Kinematics of a Configurable, Highly-Articulated, Multi-Purpose Snake</a></h3>
                 <p>Haitham Alshehri<sup>*</sup>, <strong>Nils Roede</strong><sup>*</sup>, Andrew Yu, Mark Yim</p>
                 <p class="publication-meta">IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2026</p>
-                <p class="publication-meta">* Haitham Alshehri and Nils Roede contributed equally as co-first authors.</p>
+                <p class="publication-meta">* These authors contributed equally to this work.</p>
+              </li>
+              <li>
+                <h3>ModSim: An Open-Source Framework for Dynamic Modular Robot Simulation</h3>
+                <p>Angelina Wong, Akshay Ram Panyam, <strong>Nils Roede</strong>, Mark Yim</p>
+                <p class="publication-meta">Workshop paper · IROS 2026 Workshop on Modular Robots</p>
+                <div class="publication-resources">
+                  <a class="text-link publication-resource" href="https://github.com/modlab-upenn/ModSim" aria-label="Code for ModSim on GitHub">Code</a>
+                </div>
               </li>
               <li>
                 <h3><a class="text-link" href="https://arxiv.org/abs/2608.00401">Embodied Passive Aeroacoustic Perception Enables Relative Sensing and Pursuit Between Aerial Robots</a></h3>
                 <p>Yanbaihui Liu, Ravi Prakash, Li-Yu Lo, <strong>Nils Roede</strong>, Boyuan Chen</p>
                 <p class="publication-meta">arXiv preprint, 2026</p>
+                <div class="publication-resources">
+                  <a class="text-link publication-resource" href="https://generalroboticslab.com/SonicFly" aria-label="SonicFly project website">Website</a>
+                  <a class="text-link publication-resource" href="https://arxiv.org/abs/2608.00401" aria-label="SonicFly paper on arXiv">Paper</a>
+                  <a class="text-link publication-resource" href="https://github.com/generalroboticslab/SonicFly" aria-label="Code for SonicFly on GitHub">Code</a>
+                  <a class="text-link publication-resource" href="https://www.youtube.com/watch?v=GVpQvWdgkU4" aria-label="SonicFly video on YouTube">Video</a>
+                </div>
               </li>
             </ul>
           </div>

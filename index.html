@@ -7,7 +7,7 @@
       name="description"
       content="Nils Roede is a PhD researcher in Penn’s GRASP Lab and ModLab working on modular and reconfigurable robotics."
     />
-    <meta name="theme-color" content="#0b1714" />
+    <meta name="theme-color" content="#101c30" />
     <title>Nils Roede — Robotics Researcher</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -17,18 +17,17 @@
     />
     <style>
       :root {
-        --ink: #10221c;
-        --muted: #5d6b66;
+        --ink: #101c30;
+        --muted: #536074;
         --paper: #f3f1e9;
-        --line: rgba(16, 34, 28, 0.14);
-        --green: #1e6b50;
-        --orange: #e66b3e;
+        --line: rgba(16, 28, 48, 0.16);
+        --accent: #173761;
         --display: "Manrope", sans-serif;
         --mono: "DM Mono", monospace;
       }
 
       * { box-sizing: border-box; }
-      html { scroll-behavior: smooth; scroll-padding-top: 92px; }
+      html { scroll-behavior: smooth; scroll-padding-top: 72px; }
       body {
         margin: 0;
         color: var(--ink);
@@ -37,7 +36,7 @@
         line-height: 1.65;
       }
       a { color: inherit; }
-      a:focus-visible { outline: 3px solid var(--orange); outline-offset: 4px; }
+      a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
 
       .shell { width: min(1180px, calc(100% - 48px)); margin-inline: auto; }
       .site-header {
@@ -57,19 +56,18 @@
         color: white;
       }
       .skip-link:not(:focus) { clip-path: inset(50%); }
-      .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 32px; }
-      .brand { font: 500 0.78rem var(--mono); text-decoration: none; letter-spacing: 0.05em; }
-      .brand::before { content: "●"; color: var(--orange); margin-right: 9px; }
-      .nav-links { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 26px; }
-      .nav-links a { color: var(--muted); font-size: 0.88rem; font-weight: 600; text-decoration: none; }
-      .nav-links a:hover { color: var(--green); }
+      .nav { min-height: 56px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+      .brand { font-size: 1rem; font-weight: 700; text-decoration: none; }
+      .nav-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; }
+      .nav-links a { color: var(--muted); font-size: 0.9rem; font-weight: 600; text-decoration: none; }
+      .nav-links a:hover { color: var(--accent); }
 
       .hero {
         display: grid;
         grid-template-columns: minmax(0, 1fr) minmax(240px, 320px);
         align-items: center;
-        gap: clamp(32px, 7vw, 96px);
-        padding-block: clamp(48px, 7vw, 88px);
+        gap: clamp(28px, 5vw, 72px);
+        padding-block: clamp(40px, 5.5vw, 72px);
       }
       h1 {
         margin: 0;
@@ -105,9 +103,9 @@
         border-radius: 50%;
         background: var(--muted);
       }
-      .text-link { color: var(--green); text-underline-offset: 0.2em; }
+      .text-link { color: var(--accent); text-underline-offset: 0.2em; }
       .text-link:hover { color: var(--ink); }
-      .hero-copy { max-width: 60ch; margin: 22px 0 0; color: var(--muted); font-size: clamp(1rem, 1.4vw, 1.2rem); }
+      .hero-copy { max-width: 60ch; margin: 16px 0 0; color: var(--muted); font-size: clamp(1rem, 1.4vw, 1.2rem); }
 
       .headshot {
         display: block;
@@ -120,17 +118,17 @@
         border-radius: 16px;
       }
 
-      section.content { padding-block: 110px; border-top: 1px solid var(--line); }
-      .section-grid { display: grid; grid-template-columns: 0.44fr 1fr; gap: clamp(50px, 10vw, 150px); }
+      section.content { padding-block: 72px; border-top: 1px solid var(--line); }
+      .section-grid { display: grid; grid-template-columns: 0.44fr 1fr; gap: clamp(32px, 5vw, 72px); }
       h2 { margin: 0; font-size: clamp(2rem, 4vw, 4rem); font-weight: 500; line-height: 1; letter-spacing: -0.055em; }
       .research-tags { display: flex; flex-wrap: wrap; gap: 9px; margin: 16px 0 0; padding: 0; list-style: none; }
       .research-tags li { border: 1px solid var(--line); border-radius: 999px; padding: 7px 12px; color: var(--muted); font: 0.72rem var(--mono); background: rgba(255,255,255,.38); }
 
       .entry-list { margin: 0; padding: 0; list-style: none; }
-      .entry-list li { padding-block: 16px; border-top: 1px solid var(--line); }
-      .entry-list h3 { margin: 0 0 6px; font-size: 1.125rem; line-height: 1.4; }
+      .entry-list li { padding-block: 12px; border-top: 1px solid var(--line); }
+      .entry-list h3 { margin: 0 0 4px; font-size: 1.125rem; line-height: 1.4; }
       .entry-list p { margin: 0; font-size: 0.9rem; }
-      .update-date { display: block; margin-bottom: 6px; color: var(--muted); font: 0.8rem var(--mono); }
+      .update-date { display: block; margin-bottom: 4px; color: var(--muted); font: 0.8rem var(--mono); }
       .publication-meta { color: var(--muted); }
       .publication-resources { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
       .publication-resource {
@@ -142,17 +140,18 @@
         text-decoration: none;
       }
 
-      footer { padding-block: 58px; background: var(--ink); color: white; }
+      footer { padding-block: 40px; background: var(--ink); color: white; }
 
       @media (max-width: 800px) {
         html { scroll-padding-top: 16px; }
         .shell { width: min(100% - 32px, 620px); }
         .site-header { position: relative; }
-        .nav { flex-wrap: wrap; gap: 12px 24px; padding-block: 16px; }
-        .hero { grid-template-columns: 1fr; padding-block: 48px 56px; }
+        .nav { flex-wrap: wrap; gap: 8px 12px; padding-block: 8px; }
+        .nav-links { column-gap: 12px; }
+        .hero { grid-template-columns: 1fr; gap: 24px; padding-block: 40px; }
         .headshot { width: min(100%, 280px); }
-        .section-grid { grid-template-columns: 1fr; gap: 48px; }
-        section.content { padding-block: 78px; }
+        .section-grid { grid-template-columns: 1fr; gap: 22px; }
+        section.content { padding-block: 52px; }
       }
       @media (prefers-reduced-motion: reduce) {
         html { scroll-behavior: auto; }
@@ -163,8 +162,9 @@
     <header class="site-header">
       <a class="skip-link" href="#top">Skip to content</a>
       <nav class="nav shell" aria-label="Primary navigation">
-        <a class="brand" href="#top">NILS ROEDE / ROBOTICS</a>
+        <a class="brand" href="#">Nils Roede</a>
         <div class="nav-links">
+          <a href="#">About</a>
           <a href="#updates">Updates</a>
           <a href="#publications">Publications</a>
         </div>

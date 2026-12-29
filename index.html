@@ -108,7 +108,6 @@
       .text-link { color: var(--green); text-underline-offset: 0.2em; }
       .text-link:hover { color: var(--ink); }
       .hero-copy { max-width: 60ch; margin: 22px 0 0; color: var(--muted); font-size: clamp(1rem, 1.4vw, 1.2rem); }
-      .research-link { margin: 16px 0 0; }
 
       .headshot {
         display: block;
@@ -124,9 +123,7 @@
       section.content { padding-block: 110px; border-top: 1px solid var(--line); }
       .section-grid { display: grid; grid-template-columns: 0.44fr 1fr; gap: clamp(50px, 10vw, 150px); }
       h2 { margin: 0; font-size: clamp(2rem, 4vw, 4rem); font-weight: 500; line-height: 1; letter-spacing: -0.055em; }
-      .about-copy { font-size: clamp(1.2rem, 2.2vw, 1.75rem); line-height: 1.5; letter-spacing: -0.025em; }
-      .about-copy p:first-child { margin-top: 0; }
-      .research-tags { display: flex; flex-wrap: wrap; gap: 9px; margin: 30px 0 0; padding: 0; list-style: none; }
+      .research-tags { display: flex; flex-wrap: wrap; gap: 9px; margin: 16px 0 0; padding: 0; list-style: none; }
       .research-tags li { border: 1px solid var(--line); border-radius: 999px; padding: 7px 12px; color: var(--muted); font: 0.72rem var(--mono); background: rgba(255,255,255,.38); }
 
       .publication-list { margin: 0; padding: 0; list-style: none; }
@@ -167,14 +164,13 @@
       <nav class="nav shell" aria-label="Primary navigation">
         <a class="brand" href="#top">NILS ROEDE / ROBOTICS</a>
         <div class="nav-links">
-          <a href="#about">About</a>
           <a href="#publications">Publications</a>
         </div>
       </nav>
     </header>
 
     <main id="top" tabindex="-1">
-      <section class="hero shell" aria-labelledby="hero-title">
+      <section class="hero shell" id="about" aria-labelledby="hero-title">
         <div>
           <h1 id="hero-title">Nils Roede</h1>
           <p class="affiliation">PhD researcher at the University of Pennsylvania</p>
@@ -194,7 +190,11 @@
             I’m especially interested in how modular robots can reconfigure and reassemble into
             efficient forms suited to the demands of a task and the constraints of their environment.
           </p>
-          <p class="research-link"><a class="text-link" href="#publications">View my research</a></p>
+          <ul class="research-tags" aria-label="Research interests" role="list">
+            <li>Modular robots</li>
+            <li>Robotic actuation</li>
+            <li>Computational design</li>
+          </ul>
         </div>
         <img
           class="headshot"
@@ -204,22 +204,6 @@
           height="640"
           fetchpriority="high"
         />
-      </section>
-
-      <section class="content" id="about">
-        <div class="section-grid shell">
-          <h2>About</h2>
-          <div class="about-copy">
-            <p>I work at the intersection of robotics, machine learning, and control—developing systems that can operate robustly beyond the lab.</p>
-            <p>My research is driven by a simple question: how can robots understand the world well enough to become genuinely useful collaborators?</p>
-            <ul class="research-tags" aria-label="Research interests" role="list">
-              <li>Robot learning</li>
-              <li>Autonomous systems</li>
-              <li>Perception</li>
-              <li>Planning + control</li>
-            </ul>
-          </div>
-        </div>
       </section>
 
       <section class="content" id="publications">
@@ -265,7 +249,7 @@
 
     <footer>
       <div class="shell">
-        <small>© Nils Roede</small>
+        <small>© 2026 Nils Roede</small>
       </div>
     </footer>
   </body>
